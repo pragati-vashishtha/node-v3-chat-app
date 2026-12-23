@@ -25,7 +25,7 @@ A real-time web-based chat application built with Node.js, Express, and Socket.I
 ## Project Structure
 
 ```text
-node-v3-chat-app/
+nodejs-realtime-chat-app/
 ├── public/
 │   ├── css/
 │   ├── img/
